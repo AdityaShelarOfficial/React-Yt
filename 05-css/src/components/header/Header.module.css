@@ -1,0 +1,11 @@
+.header{
+  background-color: red;
+  width: fit-content;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 5px;
+}
+.btn{
+    color: aqua;
+    background-color: #121111;
+}
